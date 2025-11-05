@@ -1,0 +1,14 @@
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\obj\Debug\net8.0\modul8_pr8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\obj\Debug\net8.0\modul8_pr8.AssemblyInfoInputs.cache
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\obj\Debug\net8.0\modul8_pr8.AssemblyInfo.cs
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\obj\Debug\net8.0\modul8_pr8.csproj.CoreCompileInputs.cache
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\bin\Debug\net8.0\modul8_pr8.exe
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\bin\Debug\net8.0\modul8_pr8.deps.json
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\bin\Debug\net8.0\modul8_pr8.runtimeconfig.json
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\bin\Debug\net8.0\modul8_pr8.dll
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\bin\Debug\net8.0\modul8_pr8.pdb
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\obj\Debug\net8.0\modul8_pr8.dll
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\obj\Debug\net8.0\refint\modul8_pr8.dll
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\obj\Debug\net8.0\modul8_pr8.pdb
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\obj\Debug\net8.0\modul8_pr8.genruntimeconfig.cache
+C:\Users\gulden\RiderProjects\modul8_pr8\modul8_pr8\obj\Debug\net8.0\ref\modul8_pr8.dll
